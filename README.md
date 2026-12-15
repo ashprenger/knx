@@ -1,11 +1,27 @@
 # knx
 
-A compact C++20 static library for parsing and building **KNXnet/IP** frames
-(Core, Tunnelling, Routing) and **cEMI** frames, implemented strictly after the
-**KNX Standard v3.0.0**.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![C++20](https://img.shields.io/badge/C%2B%2B-20-blue.svg)](https://isocpp.org/)
+[![CMake](https://img.shields.io/badge/build-CMake-064F8C.svg)](https://cmake.org/)
+[![KNX Standard v3.0.0](https://img.shields.io/badge/KNX%20Standard-v3.0.0-0B6E4F.svg)](https://www.knx.org/)
+
+A compact, dependency-free C++20 static library for parsing and building
+**KNXnet/IP** frames (Core, Tunnelling, Routing) and **cEMI** (EMI/IMI) frames,
+implemented strictly after the **KNX Standard v3.0.0**.
+
+Suitable for KNXnet/IP clients, ETS-like commissioning tools, gateways,
+routers, protocol analyzers, simulators, test harnesses, and embedded Linux
+services that need to speak KNX IP directly from C++.
 
 All public symbols live in the namespace `ashprenger::knx` and follow
 `long_snake_case` naming.
+
+**Search keywords:** KNX, KNXnet/IP, KNX IP, KNXnet/IP Core, KNXnet/IP
+Tunnelling, KNXnet/IP Routing, TUNNELLING_REQUEST, ROUTING_INDICATION,
+CONNECT_REQUEST, SEARCH_REQUEST, DESCRIPTION_RESPONSE, DIB, HPAI, CRI, CRD,
+SRP, cEMI, EMI/IMI, L_Data.req, L_Data.ind, L_Busmon.ind, APDU, TPDU, NPDU,
+TPCI, APCI, building automation, home automation, bus systems, C++20,
+static library.
 
 ## Features
 
@@ -35,6 +51,21 @@ All public symbols live in the namespace `ashprenger::knx` and follow
   - Additional Information TLV parsing and validation
 - Strong input validation with `parse_error` exceptions
 - Self-contained: no external dependencies, C++20 only
+
+## Why this library
+
+- **Strict standard coverage** — every frame type from KNXnet/IP Core,
+  Tunnelling (including v2 Feature services), Routing, and the main cEMI
+  service families, with byte-level validation and `parse_error` on malformed
+  input.
+- **Round-trip friendly** — parse existing frames and construct new ones with
+  typed builders (`search_request`, `connect_request`, `tunneling_ack`,
+  `cemi_data_req`, `routing_busy`, etc.).
+- **Zero dependencies** — header-and-static-library design, C++20 only, easy
+  to embed in desktop tools, gateways, and Linux services.
+- **Documented and tested** — detailed protocol comments in headers, English
+  documentation, four runnable examples, and a unit test suite covering all
+  supported frame types.
 
 ## Requirements
 
