@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>
+# SPDX-License-Identifier: MIT
+
 @PACKAGE_INIT@
 
 include("${CMAKE_CURRENT_LIST_DIR}/knxTargets.cmake")

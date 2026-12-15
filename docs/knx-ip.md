@@ -103,3 +103,7 @@ Interface feature identifiers are provided by `t_interface_feature` (values
 
 `routing_indication` rejects cEMI frames whose message code is not
 `l_data_ind` (`0x29`), as required by Routing 3.8.
+
+---
+
+Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>

@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>
+// SPDX-License-Identifier: MIT
 //
 // disconnect_response.h
 //

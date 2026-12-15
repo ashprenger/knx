@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>
+// SPDX-License-Identifier: MIT
 //
 // cemi_data_req.h
 //

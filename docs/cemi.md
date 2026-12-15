@@ -110,3 +110,7 @@ Beyond structural bounds, the cEMI parser enforces:
 
 The 4-bit `NoE` and 12-bit `SIx` fields of property services are decoded from
 the packed 16-bit big-endian word at offsets `5..6`.
+
+---
+
+Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>

@@ -213,6 +213,12 @@ the corresponding headers:
 - `ROUTING_BUSY` accepts structure length `0x04` from the Routing 6.3 example
   as well as the normative `0x06`; the builder emits `0x06`.
 
+## Contact
+
+Alexander Shprenger — [alexander@shprenger.com](mailto:alexander@shprenger.com)
+
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE).
+
+Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>

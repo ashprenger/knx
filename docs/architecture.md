@@ -110,3 +110,7 @@ printed standard:
 
 `DISCONNECT_RESPONSE` is parsed strictly as the 2-octet body defined by Core
 7.8.6 (channel ID and status, no HPAI).
+
+---
+
+Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>

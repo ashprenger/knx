@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Alexander Shprenger <alexander@shprenger.com>
+# SPDX-License-Identifier: MIT
+
 cmake_minimum_required(VERSION 3.28)
 
 project(knx VERSION 0.1.0 LANGUAGES CXX)
